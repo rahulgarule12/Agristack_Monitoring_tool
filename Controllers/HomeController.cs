@@ -13,6 +13,10 @@ namespace Agristack_Monitoring_Tool.Controllers
             _logger = logger;
         }
 
+
+
+
+
         public IActionResult Index()
         {
             return View();
